@@ -65,6 +65,14 @@ Me chamo Kayque Leotério, sou natural do Rio Grande do Sul. Sou graduando em An
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" 
 />
+<img 
+    align="left" 
+    alt="SupaBase" 
+    title="SupaBase"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" 
+/>
 
 <img 
     align="left" 
